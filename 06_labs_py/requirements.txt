@@ -16,7 +16,7 @@ langchain-openai==1.7.3
 langchain-ollama==1.1.0
 
 # Retrieval & embeddings
-sentence-transformers==6.2.0
+sentence-transformers==6.3.0
 chromadb==1.5.9
 huggingface_hub==2.4.0
 rank-bm25==0.2.2
