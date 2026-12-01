@@ -24,7 +24,7 @@ faiss-cpu==1.15.1
 numpy==2.5.4
 
 # Evaluation
-ragas==0.4.3
+ragas==0.4.4
 datasets==5.1.0
 
 # Provider SDKs (see ai_client.py — dispatched via AI_PROVIDER)
